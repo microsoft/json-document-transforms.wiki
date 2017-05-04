@@ -1,4 +1,4 @@
-Verbs are used within the transformation file to specify specific transformations that should be executed. This helps perform actions that are not covered by the default transformation, such as entirely replacing an existing node. 
+Verbs are used within the transformation file to specify transformations that should be executed. This helps perform actions that are not covered by the default transformation, such as entirely replacing an existing node. 
 
 A transformation verb always applies to the values of the current node and never the key.
 
