@@ -3,7 +3,7 @@ If no behavior is specified in any JSON object, the default transformation is to
 #### Example
 
 Source:
-``` json
+``` javascript
 {
     "Version": 1,
     "Settings": {
@@ -15,7 +15,7 @@ Source:
 ```
 
 Transform:
-``` json
+``` javascript
 {
     "Version": 2,
     "Settings": {
@@ -28,7 +28,7 @@ Transform:
 ```
 
 Result:
-``` json
+``` javascript
 {
     // Overriden by the transformation file
     "Version": 2,
