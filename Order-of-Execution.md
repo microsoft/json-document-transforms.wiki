@@ -12,7 +12,7 @@ To guarantee the order of execution defined previously, the transformed file is 
 
 Starting from the root node:
 
-1)	Enqueue all JDT transformations, identified by @jdt verbs
+1)	Enqueue all JDT transformations, identified by *@jdt* verbs
 2)	Iterate through the rest of the node
     1.	Object
         1.	If it exists in the original file: step into the object and start from step 1
