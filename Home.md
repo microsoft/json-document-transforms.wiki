@@ -12,7 +12,7 @@ JSON document transformations seek to change a single JSON file (source) based o
 ## Usage
 .NET core projects support simple transformations of JSON files (such as an appSettings.json) depending on launch configurations (usually specified in a launchSettings.json). Similar to config transforms in web projects, an transformation file (such as appSettings.Production.json) can be specified with settings required only in the a specific environment. JDT defines more precisely the structure of the transformation file and allows for even more possibilities using a specific syntax.
 
-Files with specific configurations, such as [this](https://github.com/Microsoft/StopGuessing/blob/master/StopGuessing/appsettings.json), would benefit from JDT by being able to automatically change their contents based on different runtime environments. The connections strings in the example file would benefit from this by using a production, testing or staging value. Sensitive information, such as the secret phrase can also be hidden in files that are not checked in.
+Files with specific configurations would benefit from JDT by being able to automatically change their contents based on different runtime environments. Connections strings, for example, would benefit from this by using a production, testing or staging value. Sensitive information, such as passwords and secret keys can also be hidden in files that are not checked in.
 
 For more detailed information, see:
 
