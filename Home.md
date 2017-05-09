@@ -19,3 +19,5 @@ For more detailed information, see:
 * [[Transform Verbs]]
 
 * [[Transform Attributes]]
+
+* [JDT Schema](http://json.schemastore.org/jdt)
